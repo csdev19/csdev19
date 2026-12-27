@@ -12,7 +12,7 @@ My work spans enterprise platforms with U.S. and international teams, and my own
 
 An AI code reviewer that warns you and lets you decide. Review a branch on your laptop with your own Claude subscription, or every pull request in your own GitHub Actions with your own key. It never approves or blocks a merge.
 
-Open source, and contributions are welcome: **[code](https://github.com/niway-dev/wachiman) · [how to contribute](https://github.com/niway-dev/wachiman/blob/main/CONTRIBUTING.md) · [issues](https://github.com/niway-dev/wachiman/issues)**
+Open source, and contributions are welcome. **[Try it on your repo and share how it did](https://github.com/niway-dev/wachiman/issues/579)**, or **[ask for a setting that fits your project](https://github.com/niway-dev/wachiman/issues/580)**. [Code](https://github.com/niway-dev/wachiman) · [How to contribute](https://github.com/niway-dev/wachiman/blob/main/CONTRIBUTING.md)
 
 ### 🎥 [Kaipu Record](https://kaipu.app)
 
