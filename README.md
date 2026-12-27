@@ -8,6 +8,12 @@ My work spans enterprise platforms with U.S. and international teams, and my own
 
 ## 🛠️ Things I’m building
 
+### 👀 [Wachiman](https://wachiman.dev)
+
+An AI code reviewer that warns you and lets you decide. Review a branch on your laptop with your own Claude subscription, or every pull request in your own GitHub Actions with your own key. It never approves or blocks a merge.
+
+Open source, and contributions are welcome: **[code](https://github.com/niway-dev/wachiman) · [how to contribute](https://github.com/niway-dev/wachiman/blob/main/CONTRIBUTING.md) · [issues](https://github.com/niway-dev/wachiman/issues)**
+
 ### 🎥 [Kaipu Record](https://kaipu.app)
 
 A desktop screen recorder that saves recordings as regular files in a folder you choose. Screen, system audio, microphone, and camera capture—with a local-first approach.
