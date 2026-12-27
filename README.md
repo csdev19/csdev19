@@ -8,7 +8,7 @@ My work spans enterprise platforms with U.S. and international teams, and my own
 
 ## 🛠️ Things I’m building
 
-### 👀 [Wachiman](https://wachiman.dev)
+### 👮🚓 [Wachiman](https://wachiman.dev)
 
 An AI code reviewer that warns you and lets you decide. Review a branch on your laptop with your own Claude subscription, or every pull request in your own GitHub Actions with your own key. It never approves or blocks a merge.
 
