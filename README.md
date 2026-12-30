@@ -1,4 +1,4 @@
-# Cristian Sotomayor
+# Cristian
 
 Software engineer based in Lima, Peru 🇵🇪. I build products for web, mobile, and desktop, and tools that help me build the next one.
 
@@ -35,4 +35,4 @@ A mock API server for building and testing frontends without waiting for a backe
 
 ✍️ I also write about the engineering behind my projects: the decisions, experiments, and problems I run into while building them.
 
-**[Projects](https://cs19.dev/projects) · [Writing](https://cs19.dev/blog) · [Experience](https://cs19.dev/experience) · [LinkedIn](https://www.linkedin.com/in/cristian-sotomayor19/)**
+**[Projects](https://cs19.dev/projects) · [Writing](https://cs19.dev/blog) · [Experience](https://cs19.dev/experience) · [Email](mailto:cristian@niway.dev)**
